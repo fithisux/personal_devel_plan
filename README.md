@@ -16,11 +16,10 @@ Projects to do and articles to read
 * BOBJ to Julia: https://github.com/fh-wedel/bobj 
 * MCheck to Julia: https://github.com/Erlkoenig90/MCheck
 * Model Check to Julia: https://github.com/jbretsch/modelcheck
-* Port to Scala 3 : https://github.com/ldbc/ldbc_snb_datagen_spark
+* Port to Scala 3 : [https://github.com/UniFormal/MMT/tree/master/src](https://github.com/UniFormal/MMT/tree/master/src)
 * Shakila for KuzuDB and Neo4J: https://github.com/jOOQ/sakila (improve Gradle code for article)
 * LevelGraph On Go (through https://github.com/starskey-io/starskey or something else)
 * Redis Streaming notebook / Medium article
-* Tcl/Tk cosmopolitan
 
 ### Completed
 
@@ -34,49 +33,35 @@ Projects to do and articles to read
 
 ### In Flight
 
-* Redpanda Lessons: https://docs.redpanda.com/current/get-started/docker-compose-labs/
+* Datalog: https://iccl.inf.tu-dresden.de/w/images/1/1a/Modern-Datalog-lecture-notes-RW2025.pdf
+
+* Typedb hands on : https://typedb.com/docs/learn-typedb/
 
 * Markit Down for LLMs : https://realpython.com/python-markitdown/
-
-* Andrew NG, Agentic-AI: https://learn.deeplearning.ai/courses/agentic-ai/lesson/pu5xbv/welcome!
-
-* Numeryst GNN: https://www.youtube.com/playlist?list=PLLlTVphLQsuOS1XwHGLW8j2NVtXvhaa76
   
 * GeoTools tutorials: Tutorial -> https://docs.geotools.org/latest/userguide/
 
-* Mike Shah D : https://www.youtube.com/playlist?list=PLvv0ScY6vfd9Fso-3cB4CGnSlW0E4btJV
-
 * Udemy Langchain: https://www.udemy.com/home/my-courses/learning/
 
-* Apache Pinot :
-  	- https://www.youtube.com/playlist?list=PLihIrF0tCXdfN6y-twj9KtWaXM1GH4RSe **DONE**
-  	- https://www.youtube.com/playlist?list=PLihIrF0tCXdckH2BSA1D8l-QPGfVXEuFV
-  
-* Getting started with Apache Flink: https://www.youtube.com/playlist?list=PLa7VYi0yPIH2GTo3vRtX8w9tgNTTyYSux
-
-* Flink SQL : https://www.confluent.io/blog/getting-started-with-apache-flink-sql/
-
 * cmake tutorial : https://www.youtube.com/playlist?list=PLalVdRk2RC6o5GHu618ARWh0VO0bFlif4
-  
-* Delta lake:
-	- https://docs.delta.io/latest/index.html **DONE**
-	- https://docs.gcp.databricks.com/delta/index.html **DONE**
-	- https://books.japila.pl/delta-lake-internals/
-	- https://www.mage.ai/blog/how-to-build-a-data-pipeline-using-delta-lake
-	
-* KSQLDB :
-	- https://developer.confluent.io/learn-kafka/inside-ksqldb/streaming-architecture/ **DONE**
-	- https://www.youtube.com/playlist?list=PLa7VYi0yPIH3ulxsOf5g43_QiB-HOg5_Y
 
 * Spatial data-science with terra: https://rspatial.org/
   
 * Pymc tutorial: https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html
 
-* Biil Sky the Assembly Guy: https://www.youtube.com/playlist?list=PLdG1SnrYXH0GDtlL_uiVFnVM8fvWeAQya
-
 
 ### Back Burner
 
+* Andrew NG, Agentic-AI: https://learn.deeplearning.ai/courses/agentic-ai/lesson/pu5xbv/welcome!
+
+* Numeryst GNN: https://www.youtube.com/playlist?list=PLLlTVphLQsuOS1XwHGLW8j2NVtXvhaa76
+
+* Getting started with Apache Flink: https://www.youtube.com/playlist?list=PLa7VYi0yPIH2GTo3vRtX8w9tgNTTyYSux
+
+* Flink SQL : https://www.confluent.io/blog/getting-started-with-apache-flink-sql/
+  
+* Biil Sky the Assembly Guy: https://www.youtube.com/playlist?list=PLdG1SnrYXH0GDtlL_uiVFnVM8fvWeAQya
+  
 * Win32 asm examples : https://github.com/bplaat/win32asm
   
 * Disaster Recovery Article:
@@ -302,6 +287,24 @@ Projects to do and articles to read
 * 
 ### Completed
 
+* Delta lake:
+	- https://docs.delta.io/latest/index.html **DONE**
+	- https://docs.gcp.databricks.com/delta/index.html **DONE**
+	- https://books.japila.pl/delta-lake-internals/ **DONE**
+	- https://www.mage.ai/blog/how-to-build-a-data-pipeline-using-delta-lake **DONE**
+
+* KSQLDB :
+	- https://developer.confluent.io/learn-kafka/inside-ksqldb/streaming-architecture/ **DONE**
+	- https://www.youtube.com/playlist?list=PLa7VYi0yPIH3ulxsOf5g43_QiB-HOg5_Y **DONE**
+
+* Apache Pinot :
+  	- https://www.youtube.com/playlist?list=PLihIrF0tCXdfN6y-twj9KtWaXM1GH4RSe **DONE**
+  	- https://www.youtube.com/playlist?list=PLihIrF0tCXdckH2BSA1D8l-QPGfVXEuFV **DONE**
+  	  
+* Redpanda Lessons: https://docs.redpanda.com/current/get-started/docker-compose-labs/ **DONE**
+
+* Mike Shah D : https://www.youtube.com/playlist?list=PLvv0ScY6vfd9Fso-3cB4CGnSlW0E4btJV **DONE**
+  
 * Flink Superset article: https://dev.to/agileactors/yet-another-end-to-end-streaming-dashboarding-example-43dp
 
 * Ben Lambert mini ggplot intro : https://www.youtube.com/playlist?list=PLwJRxp3blEvaYRYWTqQ5ScIow8ZBm3Q92
