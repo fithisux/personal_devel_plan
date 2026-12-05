@@ -16,7 +16,6 @@ Projects to do and articles to read
 * BOBJ to Julia: https://github.com/fh-wedel/bobj 
 * MCheck to Julia: https://github.com/Erlkoenig90/MCheck
 * Model Check to Julia: https://github.com/jbretsch/modelcheck
-* Jom DMD / Medium article (whichever)
 * Port to Scala 3 : https://github.com/ldbc/ldbc_snb_datagen_spark
 * Shakila for KuzuDB and Neo4J: https://github.com/jOOQ/sakila (improve Gradle code for article)
 * LevelGraph On Go (through https://github.com/starskey-io/starskey or something else)
