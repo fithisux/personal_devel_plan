@@ -49,6 +49,11 @@ Projects to do and articles to read
   
 * Pymc tutorial: https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html
 
+* Knowledge Graph:
+  	- https://neo4j.com/developer-blog/knowledge-graph-devops-rag-application/
+  	- https://www.youtube.com/watch?v=nYQLp7itZx8
+  	- https://medium.com/geekculture/how-to-build-a-bayesian-knowledge-graph-dee1cc821d35
+  	- https://www.youtube.com/watch?v=nYQLp7itZx8
 
 ### Back Burner
 
@@ -94,12 +99,6 @@ Projects to do and articles to read
 * Dspy:
   	- https://towardsdatascience.com/intro-to-dspy-goodbye-prompting-hello-programming-4ca1c6ce3eb9
   	- https://github.com/stanfordnlp/dspy
-
-* Knowledge Graph:
-  	- https://neo4j.com/developer-blog/knowledge-graph-devops-rag-application/
-  	- https://www.youtube.com/watch?v=nYQLp7itZx8
-  	- https://medium.com/geekculture/how-to-build-a-bayesian-knowledge-graph-dee1cc821d35
-  	- https://www.youtube.com/watch?v=nYQLp7itZx8
 
 * Hardware data structures : https://www.linkedin.com/pulse/beyond-hardware-data-structures-drive-gpu-performance-feng-zhang-7i3dc/
 
