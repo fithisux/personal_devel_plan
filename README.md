@@ -6,10 +6,6 @@ Projects to do and articles to read
 
 ### In Flight
 
-* Digit Again Medium article
-* Neo4J Medium article
-
-
 ### Back Burner (Aggressive Wish List)
 * Scilab dub for D
 * Nurbs tutorial to Scilab   https://www.codeproject.com/articles/Generate-and-understand-NURBS-curves#comments-section
@@ -20,6 +16,8 @@ Projects to do and articles to read
 * Shakila for KuzuDB and Neo4J: https://github.com/jOOQ/sakila (improve Gradle code for article)
 * LevelGraph On Go (through https://github.com/starskey-io/starskey or something else)
 * Redis Streaming notebook / Medium article
+* LSM in a week :https://skyzh.github.io/mini-lsm/00-preface.html
+* Relational DB from scratch in GO: https://build-your-own.org/database/
 
 ### Completed
 
@@ -107,10 +105,6 @@ Projects to do and articles to read
 * Dolt (git for data): https://github.com/dolthub/dolt
   
 * How rocksdb works: https://news.ycombinator.com/item?id=35634673
-
-* LSM in a week :https://skyzh.github.io/mini-lsm/00-preface.html
-
-* Relational DB from scratch in GO: https://build-your-own.org/database/
 
 * Attention from scratch: https://machinelearningmastery.com/the-attention-mechanism-from-scratch/
 
@@ -285,7 +279,8 @@ Projects to do and articles to read
 * RLHF: https://wandb.ai/ayush-thakur/RLHF/reports/Understanding-Reinforcement-Learning-from-Human-Feedback-RLHF-Part-1--VmlldzoyODk5MTIx
 * 
 ### Completed
-
+* Digit Again Medium article  **WON'T DO**
+* Neo4J Medium article **WON'T DO** 
 * Delta lake:
 	- https://docs.delta.io/latest/index.html **DONE**
 	- https://docs.gcp.databricks.com/delta/index.html **DONE**
